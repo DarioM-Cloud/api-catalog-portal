@@ -5,6 +5,8 @@
 ![React](https://img.shields.io/badge/React-19-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+**Live demo:** [api-catalog-portal.vercel.app](https://api-catalog-portal.vercel.app/)
+
 An accessible catalogue of REST APIs built from their **OpenAPI** documents. Search APIs, browse
 every endpoint grouped by tag, copy a ready-to-run `curl` request and import your own API from a
 URL or by pasting its OpenAPI 3 / Swagger 2 document (JSON or YAML).
