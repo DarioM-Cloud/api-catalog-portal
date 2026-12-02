@@ -1,0 +1,17 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Currency Exchange Rates",
+    "version": "1.0.0",
+    "description": "Daily reference exchange rates, historical series and currency conversion. An invented example API."
+  },
+  "servers": [{ "url": "https://rates.example.com" }],
+  "tags": [{ "name": "rates" }, { "name": "currencies" }],
+  "paths": {
+    "/rates/latest": { "get": { "tags": ["rates"], "summary": "Latest rates for a base currency" } },
+    "/rates/{date}": { "get": { "tags": ["rates"], "summary": "Rates on a given date" } },
+    "/rates/series": { "get": { "tags": ["rates"], "summary": "Time series between two dates" } },
+    "/convert": { "get": { "tags": ["rates"], "summary": "Convert an amount between currencies" } },
+    "/currencies": { "get": { "tags": ["currencies"], "summary": "List supported currencies" } }
+  }
+}

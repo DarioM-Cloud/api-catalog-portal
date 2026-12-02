@@ -1,0 +1,31 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Task Manager",
+    "version": "3.2.0",
+    "description": "Projects, tasks and comments for small teams. A Swagger 2.0 document, to show that older specs are supported too. An invented example API."
+  },
+  "host": "tasks.example.com",
+  "basePath": "/v3",
+  "schemes": ["https"],
+  "tags": [{ "name": "projects" }, { "name": "tasks" }, { "name": "comments" }],
+  "paths": {
+    "/projects": {
+      "get": { "tags": ["projects"], "summary": "List projects" },
+      "post": { "tags": ["projects"], "summary": "Create a project" }
+    },
+    "/projects/{projectId}/tasks": {
+      "get": { "tags": ["tasks"], "summary": "List the tasks of a project" },
+      "post": { "tags": ["tasks"], "summary": "Create a task" }
+    },
+    "/tasks/{taskId}": {
+      "get": { "tags": ["tasks"], "summary": "Get a task" },
+      "put": { "tags": ["tasks"], "summary": "Replace a task" },
+      "delete": { "tags": ["tasks"], "summary": "Delete a task" }
+    },
+    "/tasks/{taskId}/comments": {
+      "get": { "tags": ["comments"], "summary": "List comments on a task" },
+      "post": { "tags": ["comments"], "summary": "Add a comment" }
+    }
+  }
+}

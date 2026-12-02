@@ -1,0 +1,29 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Pet Store",
+    "version": "1.4.0",
+    "description": "Manage pets, their adoption status and store orders. An invented example API."
+  },
+  "servers": [{ "url": "https://pets.example.com/v1" }],
+  "tags": [{ "name": "pets" }, { "name": "orders" }],
+  "paths": {
+    "/pets": {
+      "get": { "tags": ["pets"], "summary": "List pets, filtered by status" },
+      "post": { "tags": ["pets"], "summary": "Add a new pet" }
+    },
+    "/pets/{petId}": {
+      "parameters": [{ "name": "petId", "in": "path", "required": true, "schema": { "type": "string" } }],
+      "get": { "tags": ["pets"], "summary": "Get one pet" },
+      "patch": { "tags": ["pets"], "summary": "Update part of a pet" },
+      "delete": { "tags": ["pets"], "summary": "Remove a pet" }
+    },
+    "/orders": {
+      "post": { "tags": ["orders"], "summary": "Place an order" }
+    },
+    "/orders/{orderId}": {
+      "get": { "tags": ["orders"], "summary": "Get an order" },
+      "delete": { "tags": ["orders"], "summary": "Cancel an order", "deprecated": true }
+    }
+  }
+}

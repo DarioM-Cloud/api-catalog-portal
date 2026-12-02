@@ -1,0 +1,32 @@
+openapi: 3.1.0
+info:
+  title: Weather Forecast
+  version: 2.0.1
+  description: Hourly and daily forecasts, current conditions and weather alerts for any location. An invented example API.
+servers:
+  - url: https://weather.example.com/api
+tags:
+  - name: forecast
+  - name: locations
+  - name: alerts
+paths:
+  /forecast/hourly:
+    get:
+      tags: [forecast]
+      summary: Hourly forecast for the next 48 hours
+  /forecast/daily:
+    get:
+      tags: [forecast]
+      summary: Daily forecast for the next 14 days
+  /current:
+    get:
+      tags: [forecast]
+      summary: Current conditions
+  /locations/search:
+    get:
+      tags: [locations]
+      summary: Find a location by name
+  /alerts:
+    get:
+      tags: [alerts]
+      summary: Active weather alerts in a region

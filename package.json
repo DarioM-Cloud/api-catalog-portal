@@ -1,0 +1,31 @@
+{
+  "name": "api-catalog-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Accessible catalogue of REST APIs built from their OpenAPI documents.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev -p 3040",
+    "build": "next build",
+    "start": "next start -p 3040",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@vitejs/plugin-react": "6.3.0",
+    "axe-core": "4.14.1",
+    "jsdom": "31.0.1",
+    "vitest": "5.1.2"
+  }
+}
