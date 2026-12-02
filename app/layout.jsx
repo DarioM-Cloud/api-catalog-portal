@@ -7,7 +7,8 @@ const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
   : 'http://localhost:3040';
 
-const description = 'Browse and search REST APIs built from their OpenAPI documents.';
+const description =
+  'Browse and search REST APIs built from their OpenAPI documents, see every endpoint and copy a ready-to-run curl request.';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
