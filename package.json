@@ -5,7 +5,7 @@
   "description": "Accessible catalogue of REST APIs built from their OpenAPI documents.",
   "license": "MIT",
   "engines": {
-    "node": ">=20.9"
+    "node": "^22.22.2 || >=24.15.0"
   },
   "scripts": {
     "dev": "next dev -p 3040",

@@ -25,6 +25,8 @@ URL or by pasting its OpenAPI 3 / Swagger 2 document (JSON or YAML).
 
 ## Quick start
 
+Requires Node.js 22.22 or later (or 24.15 or later).
+
 ```bash
 git clone https://github.com/dariom-cloud/api-catalog-portal.git
 cd api-catalog-portal
