@@ -2,9 +2,19 @@ import Link from 'next/link';
 
 import './globals.css';
 
+// Absolute base for the social preview URLs; Vercel sets the production domain at build time.
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : 'http://localhost:3040';
+
+const description = 'Browse and search REST APIs built from their OpenAPI documents.';
+
 export const metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: 'API Catalog', template: '%s · API Catalog' },
-  description: 'Browse and search REST APIs built from their OpenAPI documents.',
+  description,
+  openGraph: { type: 'website', siteName: 'API Catalog', title: 'API Catalog', description },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({ children }) {
