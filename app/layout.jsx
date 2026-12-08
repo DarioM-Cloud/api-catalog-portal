@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 import './globals.css';
 
@@ -53,6 +55,9 @@ export default function RootLayout({ children }) {
             Independent portfolio project. The built-in APIs are invented examples.
           </div>
         </footer>
+        {/* Cookie-free visit counts and real-user speed; they only send data on Vercel deployments. */}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
